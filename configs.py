@@ -7,8 +7,8 @@ from pathlib import Path
 
 PROJECT_DIR = Path(__file__).resolve().parent
 
-PUBLIC_DIR = PROJECT_DIR / "new_dataset" / "public"
-PRIVATE_DIR = PROJECT_DIR / "new_dataset" / "private"
+PUBLIC_DIR = PROJECT_DIR / "data" / "public"
+PRIVATE_DIR = PROJECT_DIR / "data" / "private"
 
 TRAIN_IMAGES = PUBLIC_DIR / "train" / "images"
 TRAIN_ANNOTATIONS = PUBLIC_DIR / "train" / "annotations"
