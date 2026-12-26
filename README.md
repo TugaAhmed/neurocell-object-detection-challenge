@@ -7,7 +7,7 @@
 
 Track competition results and compare submissions:
 
-**[View the Live Leaderboard](https://tugaahmed.github.io/neuronal-object-detection-challenge/competition/leaderboard/leaderboard.html)**
+**[View the Live Leaderboard](https://tugaahmed.github.io/neurocell-object-detection-challenge/competition/leaderboard/leaderboard.html)**
 
 ### A Benchmark for Cell-Core Detection in Microscopy Images
 
