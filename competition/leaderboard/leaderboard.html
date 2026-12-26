@@ -1,0 +1,112 @@
+
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <meta
+    name="description"
+    content="NeuroCellCentreDB Object Detection competition leaderboard"
+  >
+
+  <title>NeuroCellCentreDB Object Detection — Leaderboard</title>
+
+  <link rel="stylesheet" href="leaderboard.css">
+</head>
+
+<body>
+
+  <header class="hero">
+
+    <div class="hero-inner">
+
+      <p class="eyebrow">COMPETITION RESULTS</p>
+
+      <h1>NeuroCellCentreDB Object Detection</h1>
+
+      <p>
+        Model submissions ranked by mAP@0.50:0.95
+        on the hidden test set.
+      </p>
+
+    </div>
+
+  </header>
+
+  <main class="container">
+
+    <section class="intro">
+
+      <div>
+
+        <h2>Leaderboard</h2>
+
+        <p class="hint">
+          Higher mAP indicates better object detection and localization.
+        </p>
+
+      </div>
+
+      <p id="status" class="status" role="status">
+        Loading results…
+      </p>
+
+    </section>
+
+    <section class="controls" aria-label="Leaderboard filters">
+
+      <input
+        id="search"
+        type="search"
+        placeholder="Search team or model…"
+        aria-label="Search team or model"
+      >
+
+      <select id="sortBy" aria-label="Sort leaderboard">
+
+        <option value="map_50_95">Best mAP</option>
+        <option value="submission_date">Most recent</option>
+        <option value="team">Team name</option>
+
+      </select>
+
+    </section>
+
+    <section class="table-wrap">
+
+      <table id="leaderboard">
+
+        <thead>
+
+          <tr>
+
+            <th scope="col">Rank</th>
+            <th scope="col">Team</th>
+            <th scope="col">Model</th>
+            <th scope="col">mAP@0.50:0.95 ↑</th>
+            <th scope="col">Submission date</th>
+            <th scope="col">Submitter</th>
+
+          </tr>
+
+        </thead>
+
+        <tbody></tbody>
+
+      </table>
+
+    </section>
+
+    <p class="footnote">
+      Scores are calculated by the competition evaluation workflow
+      using private test annotations.
+    </p>
+
+  </main>
+
+  <script src="leaderboard.js"></script>
+
+</body>
+</html>
