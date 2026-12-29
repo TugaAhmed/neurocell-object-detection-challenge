@@ -50,6 +50,38 @@ The original annotations provide cell-centre coordinates. For this competition, 
 
 These boxes represent cell-core regions around the annotated centres. They should not be interpreted as complete cell or neurite boundaries.
 
+
+## Annotation example
+
+<table>
+  <tr>
+    <td align="center">
+      <b>Original Image</b>
+    </td>
+    <td align="center">
+      <b>Image with Bounding Boxes</b>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <img src="images/obj_detect_image.png" width="400">
+    </td>
+    <td>
+      <img src="images/obj_detect_annotation.png" width="400">
+    </td>
+  </tr>
+</table>
+
+
+The example shows a microscopy image with bounding boxes around annotated cell cores.
+
+- **Image:** Grayscale microscopy input.
+- **Bounding boxes:** Approximate cell-core regions derived from annotated centres.
+- **Class:** `cell_core`.
+- **Class ID:** `0`.
+
+---
+
 ### Dataset split
 
 The competition preserves the dataset's published partitions.
@@ -118,36 +150,6 @@ Coordinates are absolute pixel values measured from the top-left corner of the i
 
 ---
 
-## Annotation example
-
-<table>
-  <tr>
-    <td align="center">
-      <b>Original Image</b>
-    </td>
-    <td align="center">
-      <b>Image with Bounding Boxes</b>
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <img src="images/obj_detect_image.png" width="400">
-    </td>
-    <td>
-      <img src="images/obj_detect_annotation.png" width="400">
-    </td>
-  </tr>
-</table>
-
-
-The example shows a microscopy image with bounding boxes around annotated cell cores.
-
-- **Image:** Grayscale microscopy input.
-- **Bounding boxes:** Approximate cell-core regions derived from annotated centres.
-- **Class:** `cell_core`.
-- **Class ID:** `0`.
-
----
 
 ## Repository Structure
 
