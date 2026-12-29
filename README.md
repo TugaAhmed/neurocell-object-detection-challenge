@@ -120,7 +120,25 @@ Coordinates are absolute pixel values measured from the top-left corner of the i
 
 ## Annotation example
 
-![Example microscopy image with cell-core bounding boxes](docs/assets/sample_detection.png)
+<table>
+  <tr>
+    <td align="center">
+      <b>Original Image</b>
+    </td>
+    <td align="center">
+      <b>Image with Bounding Boxes</b>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <img src="images/obj_detect_image.png" width="400">
+    </td>
+    <td>
+      <img src="images/obj_detect_annotation.png" width="400">
+    </td>
+  </tr>
+</table>
+
 
 The example shows a microscopy image with bounding boxes around annotated cell cores.
 
